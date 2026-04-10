@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bavanesh | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfolio of Bavanesh, a B.Tech student passionate about technology and software development.">
+</head>
+<body>
+    <!-- Background Elements for elegant dark theme -->
+    <div class="bg-gradient-1"></div>
+    <div class="bg-gradient-2"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">Bavanesh<span>.</span></a>
+            
+            <div class="menu-icon" id="menu-icon">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h2 class="welcome-text">Welcome to my portfolio</h2>
+                <h1 class="main-title">I'm <span class="highlight">Bavanesh</span></h1>
+                <p class="subtitle">A passionate <span class="highlight-secondary">B.Tech Student</span> dedicated to crafting elegant code and innovative solutions.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary-btn">Let's Talk</a>
+                    <a href="#about" class="btn secondary-btn">Discover More</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-wrapper">
+                    <!-- Placeholder, but styled beautifully -->
+                    <div class="profile-placeholder">
+                        <div class="initial">B</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <div class="section-header">
+                <h2>About <span class="highlight">Me</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text glass-card">
+                    <p>Hello! I'm <strong>Bavanesh</strong>, an enthusiastic B.Tech student with a deep passion for technology and continuous learning. I'm currently focused on expanding my skills and exploring the limitless possibilities of software development.</p>
+                    <p>This portfolio is created for my study purposes, serving as a canvas to document my journey, showcase my projects, and demonstrate my evolving capabilities as a budding engineer.</p>
+                    <ul class="quick-facts">
+                        <li><strong>Education:</strong> B.Tech Undergraduate</li>
+                        <li><strong>Focus:</strong> Software Engineering & Web Technologies</li>
+                        <li><strong>Goal:</strong> Building impactful and beautiful applications</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="content-section">
+            <div class="section-header">
+                <h2>My <span class="highlight">Skills</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">{'</>'}</div>
+                    <h3>Web Development</h3>
+                    <p>Crafting responsive and interactive web applications using modern HTML, CSS, and JavaScript.</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">{'{}'}</div>
+                    <h3>Programming</h3>
+                    <p>Strong problem-solving skills and understanding of core programming concepts and algorithms.</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">{'💡'}</div>
+                    <h3>Continuous Learning</h3>
+                    <p>Always eager to discover new technologies, frameworks, and best practices in the tech world.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section mb-large">
+            <div class="section-header">
+                <h2><span class="highlight">Contact</span> Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-container glass-card">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="contact-detail">
+                        <strong>Email:</strong> bavanesh3206@gmail.com
+                    </div>
+                    <div class="contact-detail">
+                        <strong>Location:</strong> Campus / Online
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="logo">Bavanesh<span>.</span></a>
+            <p>&copy; 2026 Bavanesh. Built for study purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
